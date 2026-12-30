@@ -1,5 +1,15 @@
 [
  {
+  "product": "LY",
+  "version": "3.2.2",
+  "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.2.exe",
+  "file": "files/AIES-AutoDraft-3.2.2.exe",
+  "sha": "3c9a811c46677dbffabb0b49d22a5b06e63e58d53c8aebe819ffad3ab1309ea6",
+  "size": 38666688,
+  "date": "2026-12-30",
+  "notes": "• The program opens at once on a new computer: the first 3 days need no phone number, no e-mail and no internet.\n• After that, write your phone number and e-mail to get 11 more free days.\n• The plans window shows the launch offer: old price, new price and the last day."
+ },
+ {
   "product": "CD",
   "version": "2.9.5",
   "url": "https://aies-software.github.io/files/AIES-Connection-Drawings-2.9.5.exe",
