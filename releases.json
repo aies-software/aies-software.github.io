@@ -1,23 +1,23 @@
 [
  {
   "product": "SETUP",
-  "version": "3.2.0",
-  "url": "https://aies-software.github.io/files/AIES-Setup-3.2.0.exe",
-  "file": "files/AIES-Setup-3.2.0.exe",
-  "sha": "200c84d67c567baebae7cd50460c267e2ab5dc81b6739ce2b74821c3cbd9c610",
-  "size": 44601165,
+  "version": "3.2.1",
+  "url": "https://aies-software.github.io/files/AIES-Setup-3.2.1.exe",
+  "file": "files/AIES-Setup-3.2.1.exe",
+  "sha": "1823b4a0a1243f4453572bed9c2a3d39964911f258f9f2e57605ed383aa90388",
+  "size": 44197615,
   "date": "2026-12-30",
-  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.4, AIES ConnectFlow 1.2.0 and AIES AutoDraft 3.2.0\n• AIES AutoDraft is the new name of S2K Layout; the old program and its icons are replaced\n• ConnectFlow is added to SAP2000 while installing; Windows asks once for administrator rights, only when SAP2000 v22 or older is there"
+  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.4, AIES ConnectFlow 1.2.0 and AIES AutoDraft 3.2.1\n• AutoDraft 3.2.1: Ctrl+C in AutoCAD works on everything in the finished drawing, and the design loads show in the preview too\n• Installs over any older version; ConnectFlow is added to SAP2000 while installing, and Windows asks once for administrator rights only when SAP2000 v22 or older is there"
  },
  {
   "product": "LY",
-  "version": "3.2.0",
-  "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.0.exe",
-  "file": "files/AIES-AutoDraft-3.2.0.exe",
-  "sha": "0406db889385f18a690c25f2086332f8bb29bf2dc294eda64dbf33b6b2861714",
-  "size": 39064399,
+  "version": "3.2.1",
+  "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.1.exe",
+  "file": "files/AIES-AutoDraft-3.2.1.exe",
+  "sha": "5a3a7cf48c11da49304819cd8e5734a7e565d7487b34994036b4e562c5654d45",
+  "size": 38658359,
   "date": "2026-12-30",
-  "notes": "New name and icon (before: S2K Layout).\nOpens the SAP2000 model itself (.sdb).\nText and dimensions: names, sizes and distances, seen at once on the sheets.\nLand limits: the outline of the building at the base; type the length you need.\nDimension lines stop at the face of the section.\nSafer update: the version you have stays until the new one is open."
+  "notes": "• Copy from the finished drawing with Ctrl+C in AutoCAD works for everything: axes, titles, whole sheets. For drawings made with 3.2.0, press Generate drawings again first\n• The design loads you write in Drawing options are shown in the preview too"
  },
  {
   "product": "CF",
@@ -38,5 +38,25 @@
   "size": 3073536,
   "date": "2026-12-30",
   "notes": "• Cleaner sheets: extension lines start at the face of the part, plates are one light polyline with real arcs, and dimension values stand on free places\n• Drop a .ideaCon file: with IDEA StatiCa 24.1 or newer every connection in it is drawn; without it a short guide shows the free IDEA StatiCa Viewer\n• Free trial of 14 days: the first 3 open at once, with no internet. A code opens the other 11: by e-mail, on the AIES website, or from AIES on WhatsApp\n• Safer automatic update: a broken download goes on where it stopped, every file is checked, and the old version comes back by itself when the new one does not start"
+ },
+ {
+  "product": "SETUP",
+  "version": "3.2.0",
+  "url": "https://aies-software.github.io/files/AIES-Setup-3.2.0.exe",
+  "file": "files/AIES-Setup-3.2.0.exe",
+  "sha": "200c84d67c567baebae7cd50460c267e2ab5dc81b6739ce2b74821c3cbd9c610",
+  "size": 44601165,
+  "date": "2026-12-30",
+  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.4, AIES ConnectFlow 1.2.0 and AIES AutoDraft 3.2.0\n• AIES AutoDraft is the new name of S2K Layout; the old program and its icons are replaced\n• ConnectFlow is added to SAP2000 while installing; Windows asks once for administrator rights, only when SAP2000 v22 or older is there"
+ },
+ {
+  "product": "LY",
+  "version": "3.2.0",
+  "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.0.exe",
+  "file": "files/AIES-AutoDraft-3.2.0.exe",
+  "sha": "0406db889385f18a690c25f2086332f8bb29bf2dc294eda64dbf33b6b2861714",
+  "size": 39064399,
+  "date": "2026-12-30",
+  "notes": "New name and icon (before: S2K Layout).\nOpens the SAP2000 model itself (.sdb).\nText and dimensions: names, sizes and distances, seen at once on the sheets.\nLand limits: the outline of the building at the base; type the length you need.\nDimension lines stop at the face of the section.\nSafer update: the version you have stays until the new one is open."
  }
 ]
