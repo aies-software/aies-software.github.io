@@ -1,5 +1,15 @@
 [
  {
+  "product": "CD",
+  "version": "2.9.5",
+  "url": "https://aies-software.github.io/files/AIES-Connection-Drawings-2.9.5.exe",
+  "file": "files/AIES-Connection-Drawings-2.9.5.exe",
+  "sha": "a1d9b037b3b9fa25ade240810076c37766cc399f58bc48df4dd896b25956f0d5",
+  "size": 3087872,
+  "date": "2026-12-30",
+  "notes": "• A new computer opens the program at once, with 3 free days: no phone number, no e-mail, no internet needed\n• Outbox: connections that 2.9.4 marked as sent without sending them now reach the AIES server. When one is not sent, the window shows the reason\n• The start screen, the buttons and the messages now name .ideaCon projects first, then IFC files\n• Plans show the launch offer: 40% off until 30 January 2027"
+ },
+ {
   "product": "SETUP",
   "version": "3.2.1",
   "url": "https://aies-software.github.io/files/AIES-Setup-3.2.1.exe",
