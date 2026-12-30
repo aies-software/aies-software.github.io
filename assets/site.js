@@ -4,14 +4,14 @@
   const T = {
     en: { month: '1 month', m3: '3 months', year: '1 year', one: 'One program', all: 'All three programs', oneP: 'AutoDraft, ConnectFlow or Connection Drawings', allP: 'AutoDraft, ConnectFlow and Connection Drawings', full: 'Everything the program can do', upd: 'All updates during the subscription', pc: 'One computer',
       payEG: 'Pay by InstaPay.', payINT: 'Pay by bank transfer in US dollars.', payMore: 'The payment details are in the program, in Plans.',
-      noPrice: 'The prices could not be loaded', again: 'Try again', net: 'There is no internet connection.', server: 'The AIES server did not answer. Try again in a minute, or write to us on WhatsApp.', setup: 'This page is not connected to the AIES server yet.',
+      playIt: 'Play the lesson', noVid: 'This lesson could not be loaded.', codec: 'This browser cannot play the video. Try Chrome, Edge or Safari.', gone: 'The connection to the website was cut. Check the internet and try again.', noPrice: 'The prices could not be loaded', again: 'Try again', net: 'There is no internet connection.', server: 'The AIES server did not answer. Try again in a minute, or write to us on WhatsApp.', setup: 'This page is not connected to the AIES server yet.',
       started: 'Your download has started', s1: 'Open AIES-Setup.exe when it finishes.', s2: 'If Windows shows an "unknown publisher" warning, press More info, then Run anyway. It appears because the installer has no paid digital signature.', s3: 'Choose the programs you want. The free trial starts when you open one.', not: 'Nothing happened?', here: 'Download again', close: 'Close',
       soon: 'The installer is not here yet', soonP: 'We are putting the new version in place. Write to us and we will send it to you as soon as it is ready.', wa: 'Write to us on WhatsApp', phone: 'This is a Windows program. If you are on a phone, open this page on your computer.',
       sent: m => `We sent the code to ${m}. It works for 15 minutes. Look in the spam folder too.`, wait: 'Please wait…', code: p => `Your code for ${p}`, use: (p, n) => `Type it in the trial window of ${p}, on the computer with that Machine ID. ${n === 1 ? 'One day is' : n + ' days are'} left in the trial.`, copied: 'Copied', copy: 'Copy',
       e: { product: 'Choose the program first.', email: 'Check the e-mail address.', phone: 'Write the phone number with the country code, for example +1 or 00.', wait: 'A code was sent a moment ago. Wait one minute, then ask again.', many: 'Too many codes were asked for. Try again in an hour, or write to us on WhatsApp.', quota: 'We have reached the number of e-mails we can send today. Try again tomorrow, or write to us on WhatsApp and we will give you the code.', mid: 'The Machine ID has 16 letters and numbers. Copy it from the program.', otp: 'That is not the code in the e-mail. Check the 6 digits.', expired: 'The code from the e-mail has expired. Ask for a new one.', denied: 'The free trial is not available for this computer. Write to us on WhatsApp.', used: 'This phone or e-mail already had a trial of this program on another computer.', ended: 'The free trial of this program on this computer has ended.' } },
     ar: { month: 'شهر', m3: '3 شهور', year: 'سنة', one: 'برنامج واحد', all: 'البرامج الثلاثة', oneP: 'AutoDraft أو ConnectFlow أو Connection Drawings', allP: 'AutoDraft و ConnectFlow و Connection Drawings', full: 'كل إمكانيات البرنامج', upd: 'كل التحديثات خلال مدة الاشتراك', pc: 'جهاز واحد',
       payEG: 'الدفع عن طريق InstaPay.', payINT: 'الدفع بتحويل بنكي بالدولار الأمريكي.', payMore: 'بيانات الدفع موجودة داخل البرنامج في Plans.',
-      noPrice: 'لم نتمكن من تحميل الأسعار', again: 'حاول مرة أخرى', net: 'لا يوجد اتصال بالإنترنت.', server: 'خادم AIES لم يرد. حاول بعد دقيقة أو راسلنا على واتساب.', setup: 'هذه الصفحة غير متصلة بخادم AIES بعد.',
+      playIt: 'شغّل الدرس', noVid: 'لم نتمكن من تحميل هذا الدرس.', codec: 'هذا المتصفح لا يستطيع تشغيل الفيديو. جرّب Chrome أو Edge أو Safari.', gone: 'انقطع الاتصال بالموقع. راجع الإنترنت وحاول مرة أخرى.', noPrice: 'لم نتمكن من تحميل الأسعار', again: 'حاول مرة أخرى', net: 'لا يوجد اتصال بالإنترنت.', server: 'خادم AIES لم يرد. حاول بعد دقيقة أو راسلنا على واتساب.', setup: 'هذه الصفحة غير متصلة بخادم AIES بعد.',
       started: 'بدأ التحميل', s1: 'افتح ملف AIES-Setup.exe بعد انتهاء التحميل.', s2: 'إذا ظهر تحذير "ناشر غير معروف" من ويندوز اضغط More info ثم Run anyway. يظهر لأن ملف التثبيت بدون توقيع رقمي مدفوع.', s3: 'اختر البرامج التي تريدها. تبدأ التجربة المجانية عند فتح أي برنامج.', not: 'لم يحدث شيء؟', here: 'حمّل مرة أخرى', close: 'إغلاق',
       soon: 'ملف التثبيت غير متاح الآن', soonP: 'نجهّز النسخة الجديدة. راسلنا وسنرسلها لك فور جاهزيتها.', wa: 'راسلنا على واتساب', phone: 'البرامج تعمل على ويندوز. إذا كنت على الهاتف فافتح الصفحة من الكمبيوتر.',
       sent: m => `أرسلنا الكود إلى \u2068${m}\u2069. الكود صالح لمدة 15 دقيقة. راجع أيضًا الرسائل غير المرغوبة.`, wait: 'لحظة من فضلك…', code: p => `كود ${p}`, use: (p, n) => `اكتبه في شباك التجربة في ${p} على الجهاز صاحب هذا الرقم. المتبقي من التجربة: ${n} يوم.`, copied: 'تم النسخ', copy: 'نسخ',
@@ -99,6 +99,24 @@
     const show = i => { n = i; im.forEach((x, k) => { x.classList.toggle('on', k === i); if (k === i || k === (i + 1) % 3) x.loading = 'eager' }); bs.forEach((b, k) => b.setAttribute('aria-pressed', k === i)) };
     bs.forEach((b, i) => b.addEventListener('click', () => { clearInterval(timer); show(i) }));
     if (!calm) { timer = setInterval(() => { if (!document.hidden && !s.matches(':hover')) show((n + 1) % 3) }, 5500) }
+  });
+
+  // ---- video lessons: one player, the list changes it. Nothing is loaded before somebody presses play
+  $$('[data-lessons]').forEach(box => {
+    const v = $('video', box), as = $$('ol a', box), fail = $('.fail', box), t = T[lang(box)];
+    const open = a => {
+      as.forEach(x => x === a ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')); fail.hidden = true;
+      v.poster = a.href.replace(/mp4$/, 'jpg'); v.src = a.href; v.setAttribute('aria-label', $('.nm', a).textContent);
+      v.play().catch(() => { }); const r = v.getBoundingClientRect(); if (r.top < 72 || r.bottom > innerHeight) v.scrollIntoView({ block: 'center' })
+    };
+    const big = el('button', null, 'play'); big.type = 'button'; big.setAttribute('aria-label', t.playIt); big.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15L20 12z" fill="currentColor"/></svg>';
+    v.controls = false; v.after(big); big.onclick = () => { v.play().catch(() => { }); v.focus() }; const on = () => { v.controls = true; big.remove() }; v.addEventListener('play', on); v.addEventListener('error', on);
+    as.forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); open(a) }));
+    v.addEventListener('error', async () => {
+      const src = v.currentSrc || v.src; let why = t.gone;
+      if (!navigator.onLine) why = t.net; else try { const r = await fetch(src, { method: 'HEAD', cache: 'no-store' }); why = r.ok ? t.codec : `(${r.status})` } catch { }
+      fail.replaceChildren(t.noVid + ' ' + why + ' '); const b = el('button', t.again, 'go'); b.type = 'button'; b.onclick = () => open(as.find(a => a.hasAttribute('aria-current'))); fail.append(b); fail.hidden = false
+    });
   });
 
   // ---- prices
