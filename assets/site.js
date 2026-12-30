@@ -60,6 +60,17 @@
     const body = new URLSearchParams(data);
     if (!(navigator.sendBeacon && navigator.sendBeacon(C.api, body))) fetch(C.api, { method: 'POST', body, mode: 'no-cors', keepalive: true }).catch(() => { });
   };
+  // ---- one page opened: page, language and the same random number. No name, no outside service, no advertising cookie
+  const visit = () => {
+    const f = location.pathname.split('/').pop().replace('.html', '') || 'index', ids = { 'connection-drawings': 'drawings' };
+    if (navigator.webdriver && !C.countRobots) return;
+    let z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone } catch { }
+    const data = { event: 'site_hit', region: z === 'Africa/Cairo' || z === 'Egypt' ? 'EG' : 'INT', country: '', lang: document.documentElement.lang, ver: '', page: 'v-' + (ids[f] || f), vid: visitor(), ref: '' };
+    try { const r = document.referrer && new URL(document.referrer); if (r && r.host !== location.host) data.ref = r.hostname.slice(0, 80) } catch { }
+    if (C.mock) return C.mock('site_hit', data);
+    if (C.api) fetch(C.api, { method: 'POST', body: new URLSearchParams(data), mode: 'no-cors', keepalive: true }).catch(() => { });
+  };
+  if (/^http/.test(location.protocol)) document.prerendering ? document.addEventListener('prerenderingchange', visit, { once: true }) : visit();
   function after(a, ready) {
     const L = lang(a), t = T[L]; $$('.after').forEach(x => x.remove());
     const box = el('aside', null, 'after'); box.lang = L; box.dir = L === 'ar' ? 'rtl' : 'ltr'; box.setAttribute('role', 'status');
