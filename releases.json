@@ -1,5 +1,15 @@
 [
  {
+  "product": "SETUP",
+  "version": "3.3.0",
+  "url": "https://aies-software.github.io/files/AIES-Setup-3.3.0.exe",
+  "file": "files/AIES-Setup-3.3.0.exe",
+  "sha": "4909022abd06969dfc9009e2b26c2596772be06839064399f5a9bc24ab93b635",
+  "size": 58313510,
+  "date": "2026-12-30",
+  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.5, AIES ConnectFlow 1.2.1 and AIES AutoDraft 3.2.2\n• All three open at once: the first 3 days are free with no sign-up, also with no internet\n• ConnectFlow has 345 checked connections inside it\n• Installs over any older version; Windows asks once for administrator rights only when SAP2000 v22 or older is there"
+ },
+ {
   "product": "LY",
   "version": "3.2.2",
   "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.2.exe",
@@ -8,6 +18,16 @@
   "size": 38666688,
   "date": "2026-12-30",
   "notes": "• The program opens at once on a new computer: the first 3 days need no phone number, no e-mail and no internet.\n• After that, write your phone number and e-mail to get 11 more free days.\n• The plans window shows the launch offer: old price, new price and the last day."
+ },
+ {
+  "product": "CF",
+  "version": "1.2.1",
+  "url": "https://aies-software.github.io/files/AIES-ConnectFlow-1.2.1.exe",
+  "file": "files/AIES-ConnectFlow-1.2.1.exe",
+  "sha": "62507ccaa868533c39d885c05e85c2e99da9dab44206af0ca41613395cab953e",
+  "size": 17713152,
+  "date": "2026-12-30",
+  "notes": "• Opens at once: no sign-up for the first 3 free days, also with no internet and from inside SAP2000\n• 345 checked connections are now inside the program and work with no internet. New ones still come by themselves when there is internet\n• Every library connection has a quality grade. Between connections that fit equally well, the better one is offered first\n• Choose what a detail gets with a normal click on its Mode. Select several details and set them together with the buttons above the list\n• \"Full auto\" no longer brings back a library connection that did not fit the joint\n• The plans window shows the launch offer with the normal price and the last day"
  },
  {
   "product": "CD",
