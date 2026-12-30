@@ -1,0 +1,42 @@
+[
+ {
+  "product": "SETUP",
+  "version": "3.2.0",
+  "url": "https://aies-software.github.io/files/AIES-Setup-3.2.0.exe",
+  "file": "files/AIES-Setup-3.2.0.exe",
+  "sha": "200c84d67c567baebae7cd50460c267e2ab5dc81b6739ce2b74821c3cbd9c610",
+  "size": 44601165,
+  "date": "2026-12-30",
+  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.4, AIES ConnectFlow 1.2.0 and AIES AutoDraft 3.2.0\n• AIES AutoDraft is the new name of S2K Layout; the old program and its icons are replaced\n• ConnectFlow is added to SAP2000 while installing; Windows asks once for administrator rights, only when SAP2000 v22 or older is there"
+ },
+ {
+  "product": "LY",
+  "version": "3.2.0",
+  "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.0.exe",
+  "file": "files/AIES-AutoDraft-3.2.0.exe",
+  "sha": "0406db889385f18a690c25f2086332f8bb29bf2dc294eda64dbf33b6b2861714",
+  "size": 39064399,
+  "date": "2026-12-30",
+  "notes": "New name and icon (before: S2K Layout).\nOpens the SAP2000 model itself (.sdb).\nText and dimensions: names, sizes and distances, seen at once on the sheets.\nLand limits: the outline of the building at the base; type the length you need.\nDimension lines stop at the face of the section.\nSafer update: the version you have stays until the new one is open."
+ },
+ {
+  "product": "CF",
+  "version": "1.2.0",
+  "url": "https://aies-software.github.io/files/AIES-ConnectFlow-1.2.0.exe",
+  "file": "files/AIES-ConnectFlow-1.2.0.exe",
+  "sha": "f47f51999c4ca0abf86b578bf1a720d12be18245211942caa1447c5e65735202",
+  "size": 2257920,
+  "date": "2026-12-30",
+  "notes": "• Welds are given as the leg size, from 2 4 5 6 8 10 12 14 15 16 18 20 22 24 25 mm, and at least 0.7 x the thickness of the plate welded by its edge\n• Rod and wire bracing: each rod gets a notched plate welded on it, bolted to a gusset on the column or the beam\n• Export from the SAP2000 plug-in: a short list of all load combinations comes first; only the ones you tick are read\n• Opened from SAP2000, the window is about half the screen and centred, so SAP2000 stays in view\n• Simple connections are designed in full. Others start as \"Members and loads only\"; choose \"Full auto\" to send the AIES design\n• Free trial of 14 days: the first 3 open at once, with no internet. A code opens the other 11: by e-mail, on the AIES website, or from AIES on WhatsApp\n• Safer automatic update: a broken download goes on where it stopped, every file is checked, and the old version comes back by itself when the new one does not start"
+ },
+ {
+  "product": "CD",
+  "version": "2.9.4",
+  "url": "https://aies-software.github.io/files/AIES-Connection-Drawings-2.9.4.exe",
+  "file": "files/AIES-Connection-Drawings-2.9.4.exe",
+  "sha": "1e409170ac0f49ad9feb21121e380e86ee45375912d882502459c38a5b31db36",
+  "size": 3073536,
+  "date": "2026-12-30",
+  "notes": "• Cleaner sheets: extension lines start at the face of the part, plates are one light polyline with real arcs, and dimension values stand on free places\n• Drop a .ideaCon file: with IDEA StatiCa 24.1 or newer every connection in it is drawn; without it a short guide shows the free IDEA StatiCa Viewer\n• Free trial of 14 days: the first 3 open at once, with no internet. A code opens the other 11: by e-mail, on the AIES website, or from AIES on WhatsApp\n• Safer automatic update: a broken download goes on where it stopped, every file is checked, and the old version comes back by itself when the new one does not start"
+ }
+]
