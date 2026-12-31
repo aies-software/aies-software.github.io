@@ -63,7 +63,7 @@
   // ---- one page opened: page, language and the same random number. No name, no outside service, no advertising cookie
   const visit = () => {
     const f = location.pathname.split('/').pop().replace('.html', '') || 'index', ids = { 'connection-drawings': 'drawings' };
-    if (navigator.webdriver && !C.countRobots) return;
+    if (navigator.webdriver || /bot\b|crawl|spider|Google-|Inspection|Lighthouse|Headless|facebookexternal/i.test(navigator.userAgent.replace(/cubot/i, ''))) return;      // search robots are not visitors
     let z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone } catch { }
     const data = { event: 'site_hit', region: z === 'Africa/Cairo' || z === 'Egypt' ? 'EG' : 'INT', country: '', lang: document.documentElement.lang, ver: '', page: 'v-' + (ids[f] || f), vid: visitor(), ref: '' };
     try { const r = document.referrer && new URL(document.referrer); if (r && r.host !== location.host) data.ref = r.hostname.slice(0, 80) } catch { }
