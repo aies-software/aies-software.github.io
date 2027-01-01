@@ -1,13 +1,13 @@
 [
  {
   "product": "SETUP",
-  "version": "3.4.0",
-  "url": "https://aies-software.github.io/files/AIES-Setup-3.4.0.exe",
-  "file": "files/AIES-Setup-3.4.0.exe",
-  "sha": "c42f3d6a13118edb7b62553c9d795a163623d7ba91a02c43a15b41e197b3f92a",
-  "size": 61351434,
-  "date": "2026-12-31",
-  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.7, AIES ConnectFlow 1.2.4 and AIES AutoDraft 3.4.0\n• AutoDraft: stairs drawn as an office draws them, all sheets in one PDF, and a comparison with an older model\n• ConnectFlow: angles and channels sit exactly on their bolts in IDEA StatiCa\n• Connection Drawings: brace gussets, ribs and haunches carry all their sizes\n• Installs over any older version"
+  "version": "3.4.1",
+  "url": "https://aies-software.github.io/files/AIES-Setup-3.4.1.exe",
+  "file": "files/AIES-Setup-3.4.1.exe",
+  "sha": "3a1bec85b4aaf5154aef61f5d862e80558a0fde048f04856b35db1b9c7a5146e",
+  "size": 61478903,
+  "date": "2027-01-01",
+  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.7, AIES ConnectFlow 1.2.6 and AIES AutoDraft 3.4.0\n• ConnectFlow: library connections are adapted to your joint, its sections and its loads\n• ConnectFlow: when no connection passes, it says why and what to change\n• ConnectFlow: new designs for tube truss joints, thin tube walls and bracing on base plates\n• Installs over any older version"
  },
  {
   "product": "LY",
@@ -16,8 +16,38 @@
   "file": "files/AIES-AutoDraft-3.4.0.exe",
   "sha": "f5c0c3b2aee453e67c4179d2bc40de096405fa680bd62d548d88f7f1ca415508",
   "size": 41405295,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "notes": "• Stairs are drawn as an office draws them: the hand rail with its height in the section, treads and stringers bent exactly at the landing, flights written 14 x 280 = 3920, tread numbers in circles, and a stair tower with its columns and axes.\n• PDF button: all sheets in one sharp PDF, in colour or black only.\n• Changes button: compare the model with an older one. What changed is clouded on the sheets and listed on a sheet of its own.\n• The first sheet shows a 3D picture with the real sections.\n• Clearer sheets: roof, eaves and base levels, roof slopes, larger scales where they fit, and far fewer names on top of lines.\n• Axis names come from the SAP2000 grid, also for a turned model.\n• The table of sections and the BOQ show the real sizes, with a warning when the name of a section does not match them."
+ },
+ {
+  "product": "CF",
+  "version": "1.2.6",
+  "url": "https://aies-software.github.io/files/AIES-ConnectFlow-1.2.6.exe",
+  "file": "files/AIES-ConnectFlow-1.2.6.exe",
+  "sha": "c788f633980a44dcc279539cb039342cc75bcd0e5d3c6c3b05fff75207d5aa4f",
+  "size": 18247168,
+  "date": "2027-01-01",
+  "notes": "• Library connections are adapted to your joint: picked by the kind of joint, then plates, bolts and welds are sized for its sections and loads\n• When no connection passes, ConnectFlow says why and what to change\n• New designs: tube truss joints, doublers on thin tube walls, stiffeners behind gussets, bracing gusset on the base plate\n• Hand-drawn sections (Section Designer) get connections where their walls allow it\n• Library base plates reach IDEA with their column weld"
+ },
+ {
+  "product": "CD",
+  "version": "2.9.7",
+  "url": "https://aies-software.github.io/files/AIES-Connection-Drawings-2.9.7.exe",
+  "file": "files/AIES-Connection-Drawings-2.9.7.exe",
+  "sha": "6ec81c8df380d888a47b094716192fe4839a0794c433a408d1b5651b1cd14d48",
+  "size": 3179008,
+  "date": "2027-01-01",
+  "notes": "• More accurate drawings: brace gussets, plates with cut corners, ribs and haunches now carry all their sizes; bolt grades, side anchor lengths and tube sizes come from the model itself\n• Beams and tubes turned about their own axis are drawn with their true size and position on the plate\n• New option in Settings > Views: the program writes the labels itself (sections, plates, bolts and welds)\n• Round columns drawn smooth, clear names for box and built-up sections, section lines that never cross a value"
+ },
+ {
+  "product": "SETUP",
+  "version": "3.4.0",
+  "url": "https://aies-software.github.io/files/AIES-Setup-3.4.0.exe",
+  "file": "files/AIES-Setup-3.4.0.exe",
+  "sha": "c42f3d6a13118edb7b62553c9d795a163623d7ba91a02c43a15b41e197b3f92a",
+  "size": 61351434,
+  "date": "2026-12-31",
+  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.7, AIES ConnectFlow 1.2.4 and AIES AutoDraft 3.4.0\n• AutoDraft: stairs drawn as an office draws them, all sheets in one PDF, and a comparison with an older model\n• ConnectFlow: angles and channels sit exactly on their bolts in IDEA StatiCa\n• Connection Drawings: brace gussets, ribs and haunches carry all their sizes\n• Installs over any older version"
  },
  {
   "product": "CF",
@@ -28,16 +58,6 @@
   "size": 18014208,
   "date": "2026-12-31",
   "notes": "• Angles and channels sit exactly on their bolts in IDEA StatiCa, both angles of a double angle are bolted, anchors keep their length\n• A shear connection takes no M2 / M3 by default (right-click the list to bring them back), with a warning when the torsion is large"
- },
- {
-  "product": "CD",
-  "version": "2.9.7",
-  "url": "https://aies-software.github.io/files/AIES-Connection-Drawings-2.9.7.exe",
-  "file": "files/AIES-Connection-Drawings-2.9.7.exe",
-  "sha": "6ec81c8df380d888a47b094716192fe4839a0794c433a408d1b5651b1cd14d48",
-  "size": 3179008,
-  "date": "2026-12-31",
-  "notes": "• More accurate drawings: brace gussets, plates with cut corners, ribs and haunches now carry all their sizes; bolt grades, side anchor lengths and tube sizes come from the model itself\n• Beams and tubes turned about their own axis are drawn with their true size and position on the plate\n• New option in Settings > Views: the program writes the labels itself (sections, plates, bolts and welds)\n• Round columns drawn smooth, clear names for box and built-up sections, section lines that never cross a value"
  },
  {
   "product": "SETUP",
@@ -80,16 +100,6 @@
   "notes": "• A new computer opens the program at once, with 3 free days: no phone number, no e-mail, no internet needed\n• Outbox: connections that 2.9.4 marked as sent without sending them now reach the AIES server. When one is not sent, the window shows the reason\n• The start screen, the buttons and the messages now name .ideaCon projects first, then IFC files\n• Plans show the launch offer: 40% off until 30 January 2027"
  },
  {
-  "product": "SETUP",
-  "version": "3.2.1",
-  "url": "https://aies-software.github.io/files/AIES-Setup-3.2.1.exe",
-  "file": "files/AIES-Setup-3.2.1.exe",
-  "sha": "1823b4a0a1243f4453572bed9c2a3d39964911f258f9f2e57605ed383aa90388",
-  "size": 44197615,
-  "date": "2026-12-30",
-  "notes": "• The three AIES programs in one file: Connection Drawings 2.9.4, AIES ConnectFlow 1.2.0 and AIES AutoDraft 3.2.1\n• AutoDraft 3.2.1: Ctrl+C in AutoCAD works on everything in the finished drawing, and the design loads show in the preview too\n• Installs over any older version; ConnectFlow is added to SAP2000 while installing, and Windows asks once for administrator rights only when SAP2000 v22 or older is there"
- },
- {
   "product": "LY",
   "version": "3.2.1",
   "url": "https://aies-software.github.io/files/AIES-AutoDraft-3.2.1.exe",
@@ -98,16 +108,6 @@
   "size": 38658359,
   "date": "2026-12-30",
   "notes": "• Copy from the finished drawing with Ctrl+C in AutoCAD works for everything: axes, titles, whole sheets. For drawings made with 3.2.0, press Generate drawings again first\n• The design loads you write in Drawing options are shown in the preview too"
- },
- {
-  "product": "CF",
-  "version": "1.2.0",
-  "url": "https://aies-software.github.io/files/AIES-ConnectFlow-1.2.0.exe",
-  "file": "files/AIES-ConnectFlow-1.2.0.exe",
-  "sha": "f47f51999c4ca0abf86b578bf1a720d12be18245211942caa1447c5e65735202",
-  "size": 2257920,
-  "date": "2026-12-30",
-  "notes": "• Welds are given as the leg size, from 2 4 5 6 8 10 12 14 15 16 18 20 22 24 25 mm, and at least 0.7 x the thickness of the plate welded by its edge\n• Rod and wire bracing: each rod gets a notched plate welded on it, bolted to a gusset on the column or the beam\n• Export from the SAP2000 plug-in: a short list of all load combinations comes first; only the ones you tick are read\n• Opened from SAP2000, the window is about half the screen and centred, so SAP2000 stays in view\n• Simple connections are designed in full. Others start as \"Members and loads only\"; choose \"Full auto\" to send the AIES design\n• Free trial of 14 days: the first 3 open at once, with no internet. A code opens the other 11: by e-mail, on the AIES website, or from AIES on WhatsApp\n• Safer automatic update: a broken download goes on where it stopped, every file is checked, and the old version comes back by itself when the new one does not start"
  },
  {
   "product": "CD",
